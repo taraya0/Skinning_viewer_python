@@ -1,1 +1,2 @@
 # Skinning_viewer_python
+Herramienta de visualización de modelos GLTF con rig (esqueleto) en python. La idea es poder cargar y visualizar modelos utilizando los algoritmos Linear Blend Skinning y Dual quaternion Skinnning. Actualmente, se pueden cargar modelos desde el directorio 'models' de manera estática con y sin textura.
